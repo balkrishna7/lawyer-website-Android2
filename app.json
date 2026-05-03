@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Ashwani Tripathi & Associates",
+    "slug": "ashwani-tripathi-associates",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ashwanitripathi.associates"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#0a0a0a"
+      },
+      "package": "com.ashwanitripathi.associates"
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "extra": {
+      "practiceName": "Ashwani Tripathi & Associates"
+    }
+  }
+}

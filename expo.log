@@ -1,0 +1,10 @@
+
+> ashwani-tripathi-associates-mobile@1.0.0 start
+> expo start --localhost
+
+Starting project at C:\Users\tripa\Documents\New project\mobile
+Starting Metro Bundler
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Android Bundled 18085ms C:\Users\tripa\Documents\New project\mobile\node_modules\expo\AppEntry.js (736 modules)
+Android Bundled 63ms C:\Users\tripa\Documents\New project\mobile\node_modules\expo\AppEntry.js (1 module)
